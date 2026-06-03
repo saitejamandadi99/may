@@ -1,0 +1,14 @@
+D:\c#\assignments\p\DesignPrinciples\Liskov_Substitution_principle\bin\Debug\net8.0\Liskov_Substitution_principle.exe
+D:\c#\assignments\p\DesignPrinciples\Liskov_Substitution_principle\bin\Debug\net8.0\Liskov_Substitution_principle.deps.json
+D:\c#\assignments\p\DesignPrinciples\Liskov_Substitution_principle\bin\Debug\net8.0\Liskov_Substitution_principle.runtimeconfig.json
+D:\c#\assignments\p\DesignPrinciples\Liskov_Substitution_principle\bin\Debug\net8.0\Liskov_Substitution_principle.dll
+D:\c#\assignments\p\DesignPrinciples\Liskov_Substitution_principle\bin\Debug\net8.0\Liskov_Substitution_principle.pdb
+D:\c#\assignments\p\DesignPrinciples\Liskov_Substitution_principle\obj\Debug\net8.0\Liskov_Substitution_principle.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\assignments\p\DesignPrinciples\Liskov_Substitution_principle\obj\Debug\net8.0\Liskov_Substitution_principle.AssemblyInfoInputs.cache
+D:\c#\assignments\p\DesignPrinciples\Liskov_Substitution_principle\obj\Debug\net8.0\Liskov_Substitution_principle.AssemblyInfo.cs
+D:\c#\assignments\p\DesignPrinciples\Liskov_Substitution_principle\obj\Debug\net8.0\Liskov_Substitution_principle.csproj.CoreCompileInputs.cache
+D:\c#\assignments\p\DesignPrinciples\Liskov_Substitution_principle\obj\Debug\net8.0\Liskov_Substitution_principle.dll
+D:\c#\assignments\p\DesignPrinciples\Liskov_Substitution_principle\obj\Debug\net8.0\refint\Liskov_Substitution_principle.dll
+D:\c#\assignments\p\DesignPrinciples\Liskov_Substitution_principle\obj\Debug\net8.0\Liskov_Substitution_principle.pdb
+D:\c#\assignments\p\DesignPrinciples\Liskov_Substitution_principle\obj\Debug\net8.0\Liskov_Substitution_principle.genruntimeconfig.cache
+D:\c#\assignments\p\DesignPrinciples\Liskov_Substitution_principle\obj\Debug\net8.0\ref\Liskov_Substitution_principle.dll

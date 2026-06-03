@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DesignPrinciples/DesignPrinciples.csproj" />
+  <Project Path="Liskov_Substitution_principle/Liskov_Substitution_principle.csproj" />
+  <Project Path="Open_Close_principle/Open_Close_principle.csproj" />
+  <Project Path="SingleResposibility/SingleResposibility.csproj" />
+</Solution>

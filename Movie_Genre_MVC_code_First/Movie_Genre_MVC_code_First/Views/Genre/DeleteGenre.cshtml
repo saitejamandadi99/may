@@ -1,0 +1,26 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model Genre 
+
+<form asp-action="DeleteGenre" method ="post">
+    <input type="hidden" asp-for="GenreId" />
+    <div class="form-control">
+        <label >Genre Code: </label>
+        <input asp-for="GenreCode" class="form-control" />
+    </div>
+
+    <div class="form-control">
+        <label >Genre Desc</label>
+        <input asp-for="GenreDesc"  class="form-control" />
+    </div>
+
+    <div class="form-control">
+        <button type="submit" class="btn btn-primary">
+            Delete Genre
+        </button>
+    </div>
+</form>

@@ -1,0 +1,32 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model Genre
+
+<form asp-action="AddGenre" method ="post">
+
+    <div class="form-group">
+        <label>Genre Code: </label>
+        <input asp-for="GenreCode" class="form-control" />
+        <span asp-validation-for="GenreCode"></span>
+    </div>
+    <div class="form-group">
+        <label>Genre Desc: </label>
+        <input asp-for="GenreDesc" class="form-control"/>
+        <span asp-validation-for="GenreDesc"></span>
+    </div>
+
+    <div class="form-group">
+        <button type="submit" class="btn btn-primary">Save</button>
+    </div>
+
+</form>
+
+
+<h2>Data Added Successfully</h2>
+<p>Genre Code: @Model.GenreCode <br />
+    GenreDesc : @Model.GenreDesc    
+</p>

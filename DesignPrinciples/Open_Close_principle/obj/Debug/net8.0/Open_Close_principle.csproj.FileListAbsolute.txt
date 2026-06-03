@@ -1,0 +1,14 @@
+D:\c#\assignments\p\DesignPrinciples\Open_Close_principle\bin\Debug\net8.0\Open_Close_principle.exe
+D:\c#\assignments\p\DesignPrinciples\Open_Close_principle\bin\Debug\net8.0\Open_Close_principle.deps.json
+D:\c#\assignments\p\DesignPrinciples\Open_Close_principle\bin\Debug\net8.0\Open_Close_principle.runtimeconfig.json
+D:\c#\assignments\p\DesignPrinciples\Open_Close_principle\bin\Debug\net8.0\Open_Close_principle.dll
+D:\c#\assignments\p\DesignPrinciples\Open_Close_principle\bin\Debug\net8.0\Open_Close_principle.pdb
+D:\c#\assignments\p\DesignPrinciples\Open_Close_principle\obj\Debug\net8.0\Open_Close_principle.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\assignments\p\DesignPrinciples\Open_Close_principle\obj\Debug\net8.0\Open_Close_principle.AssemblyInfoInputs.cache
+D:\c#\assignments\p\DesignPrinciples\Open_Close_principle\obj\Debug\net8.0\Open_Close_principle.AssemblyInfo.cs
+D:\c#\assignments\p\DesignPrinciples\Open_Close_principle\obj\Debug\net8.0\Open_Close_principle.csproj.CoreCompileInputs.cache
+D:\c#\assignments\p\DesignPrinciples\Open_Close_principle\obj\Debug\net8.0\Open_Close_principle.dll
+D:\c#\assignments\p\DesignPrinciples\Open_Close_principle\obj\Debug\net8.0\refint\Open_Close_principle.dll
+D:\c#\assignments\p\DesignPrinciples\Open_Close_principle\obj\Debug\net8.0\Open_Close_principle.pdb
+D:\c#\assignments\p\DesignPrinciples\Open_Close_principle\obj\Debug\net8.0\Open_Close_principle.genruntimeconfig.cache
+D:\c#\assignments\p\DesignPrinciples\Open_Close_principle\obj\Debug\net8.0\ref\Open_Close_principle.dll

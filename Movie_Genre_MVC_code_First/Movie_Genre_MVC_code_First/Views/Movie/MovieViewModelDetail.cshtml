@@ -1,0 +1,40 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+@model IEnumerable<Movie_Genre_MVC_code_First.ViewModel.ModelViewModel>
+
+    <h3>Movies View Model Details</h3>
+
+<table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>Movie Title</th>
+            <th>Movie GenreCode</th>
+            <th>Movie GenreDesc</th>
+            <th>Movie Release Date</th>
+            <th>Movie Status</th>
+            <th>Movie Rating</th>
+            <th>Movie No of Days</th>
+            </tr>
+        </thead>
+        <tbody>
+
+        @foreach(var m in Model)
+        {
+            <tr >
+                <td style="color: @m.Color">@m.Title</td>
+                <td style="color: @m.Color">@m.GenreCode</td>
+                <td style="color: @m.Color">@m.GenreDesc</td>
+                <td style="color: @m.Color">@m.ReleaseDate</td>
+                <td style="color: @m.Color">@m.MovieStatus</td>
+                <td style="color: @m.Color">@m.Rating</td>
+                <td style="color: @m.Color">@m.NoOfDays</td>
+            </tr>
+        }
+
+        </tbody>
+
+    </table>

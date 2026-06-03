@@ -1,0 +1,49 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+    var courseware = "Dot net tutorial";
+    ViewBag.Title = "Razor Control Structure";
+    var value = 20;
+}
+
+<h1> The course name is @courseware</h1>
+<hr />
+@if(value > 100)
+{
+    <p>the value is greater than 100</p>
+}
+else
+{
+    <p>The value is less than 100</p>
+}
+
+
+<hr />
+@for(var i = 0; i < 5; i++)
+{
+    <text>i = @i</text> <br />
+}
+
+<hr />
+@if(DateTime.Now.DayOfWeek == DayOfWeek.Friday)
+{
+    <p>Today is friday</p>
+}
+else
+{
+    <p>TOday is not friday</p>
+}
+
+<hr />
+
+@{
+    string[] countries = { "India", "USA", "UK", "France" };
+    <ul>
+        @foreach(var country in countries)
+        {
+            <li>@country</li>
+        }
+    </ul>
+
+}

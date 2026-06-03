@@ -1,0 +1,14 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@using Microsoft.AspNetCore.Http;
+@inject IHttpContextAccessor HttpContextAccessor;
+
+<h3>
+    Session Variables In set session 
+    username: @HttpContextAccessor?.HttpContext?.Session.GetString("username");
+    UserId: @HttpContextAccessor?.HttpContext?.Session.GetInt32("userId");
+</h3>
+

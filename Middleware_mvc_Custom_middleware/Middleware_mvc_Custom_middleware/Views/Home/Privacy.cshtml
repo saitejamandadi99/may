@@ -1,0 +1,18 @@
+﻿@{
+    ViewData["Title"] = "Privacy Policy";
+}
+<h1>@ViewData["Title"]</h1>
+
+<p>Use this page to detail your site's privacy policy.</p>
+
+<hr /> 
+<h3>
+    Data from TempData is <br />
+    Time: @TempData["currentDay"] <br />
+    Year: @TempData["currentYear"] <br />
+    Month: @ViewBag.currentMonth <br />
+</h3>
+
+@{
+    TempData.Keep();
+}

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Database_Project_1/Database_Project_1.csproj" />
+  <Project Path="Linq_Example/Linq_Example.csproj" />
+  <Project Path="Linq_Example_Employee_Class/Linq_Example_Employee_Class.csproj" />
+  <Project Path="Linq_set_Functions/Linq_set_Functions.csproj" Id="2575109f-c584-4332-81aa-318d231a27a1" />
+  <Project Path="ListExample_2/ListExample_2.csproj" />
+</Solution>

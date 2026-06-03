@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\assignments\\May\\Database_Project_1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{74ADA94F-A5CD-67FC-D2EE-93ECD3CBFED7}|Database_Project_1\\Database_Project_1.csproj|d:\\c#\\assignments\\may\\database_project_1\\database_project_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{74ADA94F-A5CD-67FC-D2EE-93ECD3CBFED7}|Database_Project_1\\Database_Project_1.csproj|solutionrelative:database_project_1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A447395-5EF8-1E56-9810-31140C513C86}|Linq_Example_Employee_Class\\Linq_Example_Employee_Class.csproj|d:\\c#\\assignments\\may\\database_project_1\\linq_example_employee_class\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A447395-5EF8-1E56-9810-31140C513C86}|Linq_Example_Employee_Class\\Linq_Example_Employee_Class.csproj|solutionrelative:linq_example_employee_class\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{74ADA94F-A5CD-67FC-D2EE-93ECD3CBFED7}|Database_Project_1\\Database_Project_1.csproj|d:\\c#\\assignments\\may\\database_project_1\\database_project_1\\database_project_1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{74ADA94F-A5CD-67FC-D2EE-93ECD3CBFED7}|Database_Project_1\\Database_Project_1.csproj|solutionrelative:database_project_1\\database_project_1.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A447395-5EF8-1E56-9810-31140C513C86}|Linq_Example_Employee_Class\\Linq_Example_Employee_Class.csproj|d:\\c#\\assignments\\may\\database_project_1\\linq_example_employee_class\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A447395-5EF8-1E56-9810-31140C513C86}|Linq_Example_Employee_Class\\Linq_Example_Employee_Class.csproj|solutionrelative:linq_example_employee_class\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2575109F-C584-4332-81AA-318D231A27A1}|Linq_set_Functions\\Linq_set_Functions.csproj|d:\\c#\\assignments\\may\\database_project_1\\linq_set_functions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2575109F-C584-4332-81AA-318D231A27A1}|Linq_set_Functions\\Linq_set_Functions.csproj|solutionrelative:linq_set_functions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9FAE70A9-BA9F-7472-656C-253F7B09EB17}|ListExample_2\\ListExample_2.csproj|d:\\c#\\assignments\\may\\database_project_1\\listexample_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9FAE70A9-BA9F-7472-656C-253F7B09EB17}|ListExample_2\\ListExample_2.csproj|solutionrelative:listexample_2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Database_Project_1.csproj",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Database_Project_1\\Database_Project_1\\Database_Project_1.csproj",
+              "RelativeDocumentMoniker": "Database_Project_1\\Database_Project_1.csproj",
+              "ToolTip": "D:\\c#\\assignments\\May\\Database_Project_1\\Database_Project_1\\Database_Project_1.csproj",
+              "RelativeToolTip": "Database_Project_1\\Database_Project_1.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-07T07:42:10.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Database_Project_1\\Database_Project_1\\Program.cs",
+              "RelativeDocumentMoniker": "Database_Project_1\\Program.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Database_Project_1\\Database_Project_1\\Program.cs",
+              "RelativeToolTip": "Database_Project_1\\Program.cs",
+              "ViewState": "AgIAAGcBAAAAAAAAAAAiwMMBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T09:28:51.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Database_Project_1\\Linq_set_Functions\\Program.cs",
+              "RelativeDocumentMoniker": "Linq_set_Functions\\Program.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Database_Project_1\\Linq_set_Functions\\Program.cs",
+              "RelativeToolTip": "Linq_set_Functions\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T08:41:47.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Database_Project_1\\Linq_Example_Employee_Class\\Employee.cs",
+              "RelativeDocumentMoniker": "Linq_Example_Employee_Class\\Employee.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Database_Project_1\\Linq_Example_Employee_Class\\Employee.cs",
+              "RelativeToolTip": "Linq_Example_Employee_Class\\Employee.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwBYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T06:41:10.149Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Database_Project_1\\Linq_Example_Employee_Class\\Program.cs",
+              "RelativeDocumentMoniker": "Linq_Example_Employee_Class\\Program.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Database_Project_1\\Linq_Example_Employee_Class\\Program.cs",
+              "RelativeToolTip": "Linq_Example_Employee_Class\\Program.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAAAFgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T06:40:49.098Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Database_Project_1\\ListExample_2\\Program.cs",
+              "RelativeDocumentMoniker": "ListExample_2\\Program.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Database_Project_1\\ListExample_2\\Program.cs",
+              "RelativeToolTip": "ListExample_2\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-05T06:05:57.039Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

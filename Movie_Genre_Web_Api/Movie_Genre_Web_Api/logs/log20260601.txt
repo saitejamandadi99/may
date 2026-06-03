@@ -1,0 +1,185 @@
+2026-06-01 10:41:49.913 +05:30 [INF] User profile is available. Using 'C:\Users\saite\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-01 10:41:50.348 +05:30 [INF] Now listening on: https://localhost:7283
+2026-06-01 10:41:50.350 +05:30 [INF] Now listening on: http://localhost:5250
+2026-06-01 10:41:50.451 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-01 10:41:50.452 +05:30 [INF] Hosting environment: Development
+2026-06-01 10:41:50.454 +05:30 [INF] Content root path: D:\c#\assignments\May\Movie_Genre_Web_Api\Movie_Genre_Web_Api
+2026-06-01 10:41:51.613 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/swagger/index.html - null null
+2026-06-01 10:41:52.316 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/swagger/index.html - 200 null text/html;charset=utf-8 728.3208ms
+2026-06-01 10:41:52.350 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-01 10:41:52.351 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/_vs/browserLink - null null
+2026-06-01 10:41:52.370 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/_framework/aspnetcore-browser-refresh.js - 200 14943 application/javascript; charset=utf-8 20.9255ms
+2026-06-01 10:41:52.467 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/_vs/browserLink - 200 null text/javascript; charset=UTF-8 115.428ms
+2026-06-01 10:41:53.358 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/swagger/v1/swagger.json - null null
+2026-06-01 10:41:53.441 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 82.7467ms
+2026-06-01 10:42:03.918 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/api/TestException/throw - null null
+2026-06-01 10:42:05.115 +05:30 [INF] Executing endpoint 'Movie_Genre_Web_Api.Controllers.TestExceptionController.ThrowException (Movie_Genre_Web_Api)'
+2026-06-01 10:42:05.136 +05:30 [INF] Route matched with {action = "ThrowException", controller = "TestException"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult ThrowException() on controller Movie_Genre_Web_Api.Controllers.TestExceptionController (Movie_Genre_Web_Api).
+2026-06-01 11:57:44.083 +05:30 [INF] User profile is available. Using 'C:\Users\saite\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-01 11:57:44.433 +05:30 [INF] Now listening on: https://localhost:7283
+2026-06-01 11:57:44.434 +05:30 [INF] Now listening on: http://localhost:5250
+2026-06-01 11:57:44.516 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-01 11:57:44.517 +05:30 [INF] Hosting environment: Development
+2026-06-01 11:57:44.518 +05:30 [INF] Content root path: D:\c#\assignments\May\Movie_Genre_Web_Api\Movie_Genre_Web_Api
+2026-06-01 11:57:45.301 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/swagger/index.html - null null
+2026-06-01 11:57:45.588 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/swagger/index.html - 200 null text/html;charset=utf-8 304.429ms
+2026-06-01 11:57:45.622 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/_vs/browserLink - null null
+2026-06-01 11:57:45.622 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-01 11:57:45.643 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/_framework/aspnetcore-browser-refresh.js - 200 14943 application/javascript; charset=utf-8 20.6719ms
+2026-06-01 11:57:45.894 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/_vs/browserLink - 200 null text/javascript; charset=UTF-8 272.1757ms
+2026-06-01 11:57:46.459 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/swagger/v1/swagger.json - null null
+2026-06-01 11:57:46.485 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 25.9307ms
+2026-06-01 11:57:52.317 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/api/ConfigValues - null null
+2026-06-01 11:57:52.413 +05:30 [INF] Executing endpoint 'Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api)'
+2026-06-01 11:57:52.436 +05:30 [INF] Route matched with {action = "TestValues", controller = "ConfigValues"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult TestValues() on controller Movie_Genre_Web_Api.Controllers.ConfigValuesController (Movie_Genre_Web_Api).
+2026-06-01 11:57:52.453 +05:30 [INF] Executing OkObjectResult, writing value of type 'Movie_Genre_Web_Api.Model.AppSettings'.
+2026-06-01 11:57:52.464 +05:30 [INF] Executed action Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api) in 22.357ms
+2026-06-01 11:57:52.465 +05:30 [INF] Executed endpoint 'Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api)'
+2026-06-01 11:57:52.466 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/api/ConfigValues - 200 null application/json; charset=utf-8 149.8788ms
+2026-06-01 12:02:58.358 +05:30 [INF] User profile is available. Using 'C:\Users\saite\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-01 12:02:58.719 +05:30 [INF] Now listening on: https://localhost:7283
+2026-06-01 12:02:58.721 +05:30 [INF] Now listening on: http://localhost:5250
+2026-06-01 12:02:58.955 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-01 12:02:58.957 +05:30 [INF] Hosting environment: Development
+2026-06-01 12:02:58.959 +05:30 [INF] Content root path: D:\c#\assignments\May\Movie_Genre_Web_Api\Movie_Genre_Web_Api
+2026-06-01 12:02:59.205 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/swagger/index.html - null null
+2026-06-01 12:02:59.478 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/swagger/index.html - 200 null text/html;charset=utf-8 291.4087ms
+2026-06-01 12:02:59.505 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/_vs/browserLink - null null
+2026-06-01 12:02:59.505 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-01 12:02:59.528 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/_framework/aspnetcore-browser-refresh.js - 200 14943 application/javascript; charset=utf-8 23.9659ms
+2026-06-01 12:02:59.568 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/_vs/browserLink - 200 null text/javascript; charset=UTF-8 63.2727ms
+2026-06-01 12:03:00.143 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/swagger/v1/swagger.json - null null
+2026-06-01 12:03:00.170 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 27.6708ms
+2026-06-01 12:03:04.037 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/api/ConfigValues - null null
+2026-06-01 12:03:04.117 +05:30 [INF] Executing endpoint 'Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api)'
+2026-06-01 12:03:04.144 +05:30 [INF] Route matched with {action = "TestValues", controller = "ConfigValues"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult TestValues() on controller Movie_Genre_Web_Api.Controllers.ConfigValuesController (Movie_Genre_Web_Api).
+2026-06-01 12:03:04.165 +05:30 [INF] Executing OkObjectResult, writing value of type 'Movie_Genre_Web_Api.Model.AppSettings'.
+2026-06-01 12:03:04.177 +05:30 [INF] Executed action Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api) in 24.8828ms
+2026-06-01 12:03:04.178 +05:30 [INF] Executed endpoint 'Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api)'
+2026-06-01 12:03:04.180 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/api/ConfigValues - 200 null application/json; charset=utf-8 143.003ms
+2026-06-01 12:03:25.067 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/api/ConfigValues - null null
+2026-06-01 12:03:25.073 +05:30 [INF] Executing endpoint 'Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api)'
+2026-06-01 12:03:25.075 +05:30 [INF] Route matched with {action = "TestValues", controller = "ConfigValues"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult TestValues() on controller Movie_Genre_Web_Api.Controllers.ConfigValuesController (Movie_Genre_Web_Api).
+2026-06-01 12:03:25.077 +05:30 [INF] Executing OkObjectResult, writing value of type 'Movie_Genre_Web_Api.Model.AppSettings'.
+2026-06-01 12:03:25.078 +05:30 [INF] Executed action Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api) in 1.9543ms
+2026-06-01 12:03:25.080 +05:30 [INF] Executed endpoint 'Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api)'
+2026-06-01 12:03:25.082 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/api/ConfigValues - 200 null application/json; charset=utf-8 14.3549ms
+2026-06-01 12:03:55.994 +05:30 [INF] User profile is available. Using 'C:\Users\saite\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-01 12:03:56.260 +05:30 [INF] Now listening on: https://localhost:7283
+2026-06-01 12:03:56.265 +05:30 [INF] Now listening on: http://localhost:5250
+2026-06-01 12:03:56.356 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-01 12:03:56.358 +05:30 [INF] Hosting environment: Development
+2026-06-01 12:03:56.359 +05:30 [INF] Content root path: D:\c#\assignments\May\Movie_Genre_Web_Api\Movie_Genre_Web_Api
+2026-06-01 12:03:56.616 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/swagger/index.html - null null
+2026-06-01 12:03:56.855 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/swagger/index.html - 200 null text/html;charset=utf-8 250.7817ms
+2026-06-01 12:03:56.883 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-01 12:03:56.883 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/_vs/browserLink - null null
+2026-06-01 12:03:56.895 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/_framework/aspnetcore-browser-refresh.js - 200 14943 application/javascript; charset=utf-8 13.269ms
+2026-06-01 12:03:56.945 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/_vs/browserLink - 200 null text/javascript; charset=UTF-8 63.316ms
+2026-06-01 12:03:57.508 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/swagger/v1/swagger.json - null null
+2026-06-01 12:03:57.534 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 26.758ms
+2026-06-01 12:04:00.803 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/api/ConfigValues - null null
+2026-06-01 12:04:00.904 +05:30 [INF] Executing endpoint 'Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api)'
+2026-06-01 12:04:00.931 +05:30 [INF] Route matched with {action = "TestValues", controller = "ConfigValues"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult TestValues() on controller Movie_Genre_Web_Api.Controllers.ConfigValuesController (Movie_Genre_Web_Api).
+2026-06-01 12:04:00.950 +05:30 [INF] Executing OkObjectResult, writing value of type 'Movie_Genre_Web_Api.Model.AppSettings'.
+2026-06-01 12:04:00.961 +05:30 [INF] Executed action Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api) in 24.7493ms
+2026-06-01 12:04:00.963 +05:30 [INF] Executed endpoint 'Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api)'
+2026-06-01 12:04:00.964 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/api/ConfigValues - 200 null application/json; charset=utf-8 162.0304ms
+2026-06-01 12:09:48.190 +05:30 [INF] User profile is available. Using 'C:\Users\saite\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-01 12:09:48.280 +05:30 [INF] Now listening on: http://localhost:5250
+2026-06-01 12:09:48.283 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-01 12:09:48.284 +05:30 [INF] Hosting environment: Development
+2026-06-01 12:09:48.285 +05:30 [INF] Content root path: D:\c#\assignments\May\Movie_Genre_Web_Api\Movie_Genre_Web_Api
+2026-06-01 12:18:06.751 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger - null null
+2026-06-01 12:18:19.308 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger - 301 0 null 12559.7248ms
+2026-06-01 12:18:19.317 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger/index.html - null null
+2026-06-01 12:18:19.379 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger/index.html - 200 null text/html;charset=utf-8 62.3987ms
+2026-06-01 12:18:19.439 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger/swagger-ui.css - null null
+2026-06-01 12:18:19.446 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger/swagger-ui-bundle.js - null null
+2026-06-01 12:18:19.447 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger/swagger-ui-standalone-preset.js - null null
+2026-06-01 12:18:19.464 +05:30 [INF] Sending file. Request path: '/swagger-ui-standalone-preset.js'. Physical path: 'N/A'
+2026-06-01 12:18:19.464 +05:30 [INF] Sending file. Request path: '/swagger-ui.css'. Physical path: 'N/A'
+2026-06-01 12:18:19.467 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger/swagger-ui-standalone-preset.js - 200 230280 text/javascript 20.692ms
+2026-06-01 12:18:19.468 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger/swagger-ui.css - 200 152034 text/css 29.2239ms
+2026-06-01 12:18:19.477 +05:30 [INF] Sending file. Request path: '/swagger-ui-bundle.js'. Physical path: 'N/A'
+2026-06-01 12:18:19.478 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger/swagger-ui-bundle.js - 200 1456926 text/javascript 31.9164ms
+2026-06-01 12:18:20.311 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger/v1/swagger.json - null null
+2026-06-01 12:18:20.332 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger/favicon-32x32.png - null null
+2026-06-01 12:18:20.335 +05:30 [INF] Sending file. Request path: '/favicon-32x32.png'. Physical path: 'N/A'
+2026-06-01 12:18:20.336 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger/favicon-32x32.png - 200 628 image/png 3.7291ms
+2026-06-01 12:18:20.418 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 106.9888ms
+2026-06-01 12:18:24.592 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/api/ConfigValues - null null
+2026-06-01 12:18:24.598 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-06-01 12:18:24.622 +05:30 [INF] Executing endpoint 'Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api)'
+2026-06-01 12:18:24.635 +05:30 [INF] Route matched with {action = "TestValues", controller = "ConfigValues"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult TestValues() on controller Movie_Genre_Web_Api.Controllers.ConfigValuesController (Movie_Genre_Web_Api).
+2026-06-01 12:18:24.646 +05:30 [INF] Executing OkObjectResult, writing value of type 'Movie_Genre_Web_Api.Model.AppSettings'.
+2026-06-01 12:18:24.663 +05:30 [INF] Executed action Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api) in 23.1234ms
+2026-06-01 12:18:24.665 +05:30 [INF] Executed endpoint 'Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api)'
+2026-06-01 12:18:24.666 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/api/ConfigValues - 200 null application/json; charset=utf-8 73.5485ms
+2026-06-01 12:19:40.357 +05:30 [INF] Application is shutting down...
+2026-06-01 12:19:45.176 +05:30 [INF] User profile is available. Using 'C:\Users\saite\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-01 12:19:45.257 +05:30 [INF] Now listening on: http://localhost:5250
+2026-06-01 12:19:45.261 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-01 12:19:45.261 +05:30 [INF] Hosting environment: Development
+2026-06-01 12:19:45.262 +05:30 [INF] Content root path: D:\c#\assignments\May\Movie_Genre_Web_Api\Movie_Genre_Web_Api
+2026-06-01 12:19:53.696 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger/index.html - null null
+2026-06-01 12:19:53.812 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger/index.html - 200 null text/html;charset=utf-8 117.7341ms
+2026-06-01 12:19:54.567 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/swagger/v1/swagger.json - null null
+2026-06-01 12:19:54.721 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 154.4534ms
+2026-06-01 12:19:57.874 +05:30 [INF] Request starting HTTP/1.1 GET http://localhost:5250/api/ConfigValues - null null
+2026-06-01 12:19:57.881 +05:30 [WRN] Failed to determine the https port for redirect.
+2026-06-01 12:19:57.903 +05:30 [INF] Executing endpoint 'Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api)'
+2026-06-01 12:19:57.919 +05:30 [INF] Route matched with {action = "TestValues", controller = "ConfigValues"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult TestValues() on controller Movie_Genre_Web_Api.Controllers.ConfigValuesController (Movie_Genre_Web_Api).
+2026-06-01 12:19:57.931 +05:30 [INF] Executing OkObjectResult, writing value of type 'Movie_Genre_Web_Api.Model.AppSettings'.
+2026-06-01 12:19:57.948 +05:30 [INF] Executed action Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api) in 24.448ms
+2026-06-01 12:19:57.949 +05:30 [INF] Executed endpoint 'Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api)'
+2026-06-01 12:19:57.951 +05:30 [INF] Request finished HTTP/1.1 GET http://localhost:5250/api/ConfigValues - 200 null application/json; charset=utf-8 76.3979ms
+2026-06-01 12:49:56.260 +05:30 [INF] User profile is available. Using 'C:\Users\saite\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-01 12:49:56.622 +05:30 [INF] Now listening on: https://localhost:7283
+2026-06-01 12:49:56.625 +05:30 [INF] Now listening on: http://localhost:5250
+2026-06-01 12:49:56.909 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-01 12:49:56.911 +05:30 [INF] Hosting environment: Development
+2026-06-01 12:49:56.912 +05:30 [INF] Content root path: D:\c#\assignments\May\Movie_Genre_Web_Api\Movie_Genre_Web_Api
+2026-06-01 12:49:57.394 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/swagger/index.html - null null
+2026-06-01 12:49:57.659 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/swagger/index.html - 200 null text/html;charset=utf-8 278.3744ms
+2026-06-01 12:49:57.686 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-01 12:49:57.687 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/_vs/browserLink - null null
+2026-06-01 12:49:57.704 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/_framework/aspnetcore-browser-refresh.js - 200 14943 application/javascript; charset=utf-8 18.0099ms
+2026-06-01 12:49:57.754 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/_vs/browserLink - 200 null text/javascript; charset=UTF-8 68.1188ms
+2026-06-01 12:49:58.356 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/swagger/v1/swagger.json - null null
+2026-06-01 12:49:58.385 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 29.4832ms
+2026-06-01 12:50:01.689 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/api/ConfigValues - null null
+2026-06-01 12:50:01.777 +05:30 [INF] Executing endpoint 'Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api)'
+2026-06-01 12:50:01.800 +05:30 [INF] Route matched with {action = "TestValues", controller = "ConfigValues"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult TestValues() on controller Movie_Genre_Web_Api.Controllers.ConfigValuesController (Movie_Genre_Web_Api).
+2026-06-01 12:50:01.814 +05:30 [INF] Executing OkObjectResult, writing value of type 'Movie_Genre_Web_Api.Model.AppSettings'.
+2026-06-01 12:50:01.827 +05:30 [INF] Executed action Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api) in 21.3499ms
+2026-06-01 12:50:01.829 +05:30 [INF] Executed endpoint 'Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api)'
+2026-06-01 12:50:01.830 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/api/ConfigValues - 200 null application/json; charset=utf-8 141.2749ms
+2026-06-01 12:50:46.793 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/swagger/index.html - null null
+2026-06-01 12:50:46.818 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/swagger/index.html - 200 null text/html;charset=utf-8 27.3092ms
+2026-06-01 12:50:46.867 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/_vs/browserLink - null null
+2026-06-01 12:50:46.868 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-01 12:50:46.880 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/_framework/aspnetcore-browser-refresh.js - 200 14943 application/javascript; charset=utf-8 11.477ms
+2026-06-01 12:50:46.904 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/_vs/browserLink - 200 null text/javascript; charset=UTF-8 36.8845ms
+2026-06-01 12:50:53.834 +05:30 [INF] User profile is available. Using 'C:\Users\saite\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-01 12:50:54.083 +05:30 [INF] Now listening on: https://localhost:7283
+2026-06-01 12:50:54.084 +05:30 [INF] Now listening on: http://localhost:5250
+2026-06-01 12:50:54.211 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-01 12:50:54.212 +05:30 [INF] Hosting environment: Development
+2026-06-01 12:50:54.213 +05:30 [INF] Content root path: D:\c#\assignments\May\Movie_Genre_Web_Api\Movie_Genre_Web_Api
+2026-06-01 12:50:54.473 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/swagger/index.html - null null
+2026-06-01 12:50:54.712 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/swagger/index.html - 200 null text/html;charset=utf-8 254.3325ms
+2026-06-01 12:50:54.740 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-01 12:50:54.740 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/_vs/browserLink - null null
+2026-06-01 12:50:54.753 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/_framework/aspnetcore-browser-refresh.js - 200 14943 application/javascript; charset=utf-8 13.5533ms
+2026-06-01 12:50:54.800 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/_vs/browserLink - 200 null text/javascript; charset=UTF-8 60.5505ms
+2026-06-01 12:50:55.385 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/swagger/v1/swagger.json - null null
+2026-06-01 12:50:55.414 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 29.4804ms
+2026-06-01 12:50:58.691 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7283/api/ConfigValues - null null
+2026-06-01 12:50:58.762 +05:30 [INF] Executing endpoint 'Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api)'
+2026-06-01 12:50:58.782 +05:30 [INF] Route matched with {action = "TestValues", controller = "ConfigValues"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.ActionResult TestValues() on controller Movie_Genre_Web_Api.Controllers.ConfigValuesController (Movie_Genre_Web_Api).
+2026-06-01 12:50:58.796 +05:30 [INF] Executing OkObjectResult, writing value of type 'Movie_Genre_Web_Api.Model.AppSettings'.
+2026-06-01 12:50:58.806 +05:30 [INF] Executed action Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api) in 19.3442ms
+2026-06-01 12:50:58.808 +05:30 [INF] Executed endpoint 'Movie_Genre_Web_Api.Controllers.ConfigValuesController.TestValues (Movie_Genre_Web_Api)'
+2026-06-01 12:50:58.809 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7283/api/ConfigValues - 200 null application/json; charset=utf-8 118.9319ms
+2026-06-01 12:51:11.273 +05:30 [INF] Application is shutting down...

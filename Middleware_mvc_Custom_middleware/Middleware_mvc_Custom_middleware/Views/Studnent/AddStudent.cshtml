@@ -1,0 +1,53 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model Student;
+
+<form asp-action="AddStudent" method="post">
+    <div class="form-group">
+
+        <label>Name: </label>
+        <input asp-for="Name" />
+    </div>
+
+    <div class="form-group">
+
+        <label>Maths: </label>
+        <input asp-for="Maths" />
+    </div>
+
+    <div class="form-group">
+
+        <label>Science: </label>
+        <input asp-for="Science" />
+    </div>
+
+    <div class="form-group">
+
+        <label>English: </label>
+        <input asp-for="English" />
+    </div>
+
+    <button class="btn btn-primary" type="submit">Submit</button>
+</form>
+<hr />
+ <h3>Filled Data</h3>
+
+<p>Name : @ViewBag.Name</p>
+<br />
+<p>Maths : @ViewBag.Maths</p>
+<br />
+<p>Science : @ViewBag.Science</p>
+<br />
+<p>English: @ViewBag.English</p>
+<br />
+<p>Total : @ViewBag.Total</p>
+<br />
+<p>Average : @ViewBag.Average</p>
+<br />
+<p>Grade : @ViewBag.Grade</p>
+
+
+

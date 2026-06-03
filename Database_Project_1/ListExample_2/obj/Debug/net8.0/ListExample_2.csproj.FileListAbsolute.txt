@@ -1,0 +1,14 @@
+D:\c#\assignments\p\Database_Project_1\ListExample_2\bin\Debug\net8.0\ListExample_2.exe
+D:\c#\assignments\p\Database_Project_1\ListExample_2\bin\Debug\net8.0\ListExample_2.deps.json
+D:\c#\assignments\p\Database_Project_1\ListExample_2\bin\Debug\net8.0\ListExample_2.runtimeconfig.json
+D:\c#\assignments\p\Database_Project_1\ListExample_2\bin\Debug\net8.0\ListExample_2.dll
+D:\c#\assignments\p\Database_Project_1\ListExample_2\bin\Debug\net8.0\ListExample_2.pdb
+D:\c#\assignments\p\Database_Project_1\ListExample_2\obj\Debug\net8.0\ListExample_2.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\assignments\p\Database_Project_1\ListExample_2\obj\Debug\net8.0\ListExample_2.AssemblyInfoInputs.cache
+D:\c#\assignments\p\Database_Project_1\ListExample_2\obj\Debug\net8.0\ListExample_2.AssemblyInfo.cs
+D:\c#\assignments\p\Database_Project_1\ListExample_2\obj\Debug\net8.0\ListExample_2.csproj.CoreCompileInputs.cache
+D:\c#\assignments\p\Database_Project_1\ListExample_2\obj\Debug\net8.0\ListExample_2.dll
+D:\c#\assignments\p\Database_Project_1\ListExample_2\obj\Debug\net8.0\refint\ListExample_2.dll
+D:\c#\assignments\p\Database_Project_1\ListExample_2\obj\Debug\net8.0\ListExample_2.pdb
+D:\c#\assignments\p\Database_Project_1\ListExample_2\obj\Debug\net8.0\ListExample_2.genruntimeconfig.cache
+D:\c#\assignments\p\Database_Project_1\ListExample_2\obj\Debug\net8.0\ref\ListExample_2.dll

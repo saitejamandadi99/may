@@ -1,0 +1,14 @@
+D:\c#\assignments\p\Database_Project_1\Linq_set_Functions\bin\Debug\net8.0\Linq_set_Functions.exe
+D:\c#\assignments\p\Database_Project_1\Linq_set_Functions\bin\Debug\net8.0\Linq_set_Functions.deps.json
+D:\c#\assignments\p\Database_Project_1\Linq_set_Functions\bin\Debug\net8.0\Linq_set_Functions.runtimeconfig.json
+D:\c#\assignments\p\Database_Project_1\Linq_set_Functions\bin\Debug\net8.0\Linq_set_Functions.dll
+D:\c#\assignments\p\Database_Project_1\Linq_set_Functions\bin\Debug\net8.0\Linq_set_Functions.pdb
+D:\c#\assignments\p\Database_Project_1\Linq_set_Functions\obj\Debug\net8.0\Linq_set_Functions.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\assignments\p\Database_Project_1\Linq_set_Functions\obj\Debug\net8.0\Linq_set_Functions.AssemblyInfoInputs.cache
+D:\c#\assignments\p\Database_Project_1\Linq_set_Functions\obj\Debug\net8.0\Linq_set_Functions.AssemblyInfo.cs
+D:\c#\assignments\p\Database_Project_1\Linq_set_Functions\obj\Debug\net8.0\Linq_set_Functions.csproj.CoreCompileInputs.cache
+D:\c#\assignments\p\Database_Project_1\Linq_set_Functions\obj\Debug\net8.0\Linq_set_Functions.dll
+D:\c#\assignments\p\Database_Project_1\Linq_set_Functions\obj\Debug\net8.0\refint\Linq_set_Functions.dll
+D:\c#\assignments\p\Database_Project_1\Linq_set_Functions\obj\Debug\net8.0\Linq_set_Functions.pdb
+D:\c#\assignments\p\Database_Project_1\Linq_set_Functions\obj\Debug\net8.0\Linq_set_Functions.genruntimeconfig.cache
+D:\c#\assignments\p\Database_Project_1\Linq_set_Functions\obj\Debug\net8.0\ref\Linq_set_Functions.dll

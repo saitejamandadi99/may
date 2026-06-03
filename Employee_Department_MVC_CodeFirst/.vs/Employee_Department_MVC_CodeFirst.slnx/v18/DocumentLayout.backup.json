@@ -1,0 +1,449 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\views\\employee\\addemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\views\\employee\\addemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\views\\department\\adddepartment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\views\\department\\adddepartment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\views\\employee\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\views\\employee\\viewemployeemodel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\views\\employee\\viewemployeemodel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\viewmodel\\modelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\viewmodel\\modelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\repository\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\repository\\departmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\views\\employee\\deleteemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\views\\employee\\deleteemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\views\\employee\\updateemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\views\\employee\\updateemployee.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\controllers\\departmentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\views\\department\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\views\\department\\deletedepartment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\views\\department\\deletedepartment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\views\\department\\updatedepartment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\views\\department\\updatedepartment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\repository\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\repository\\idepartmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\repository\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\repository\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\migrations\\20260524124543_second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\migrations\\20260524124543_second.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\migrations\\20260524123926_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\migrations\\20260524123926_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\data\\employeecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\data\\employeecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|d:\\c#\\assignments\\may\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst\\employee_department_mvc_codefirst.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{52BA3FDA-8A5C-491A-A5BC-7B9ED6BA0A20}|Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj|solutionrelative:employee_department_mvc_codefirst\\employee_department_mvc_codefirst.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddEmployee.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Employee\\AddEmployee.cshtml",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Views\\Employee\\AddEmployee.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Employee\\AddEmployee.cshtml",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Views\\Employee\\AddEmployee.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAcwCQAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-24T14:00:15.891Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Department\\Index.cshtml",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Views\\Department\\Index.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Department\\Index.cshtml",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Views\\Department\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T02:46:41.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateDepartment.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Department\\UpdateDepartment.cshtml",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Views\\Department\\UpdateDepartment.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Department\\UpdateDepartment.cshtml",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Views\\Department\\UpdateDepartment.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T02:48:12.719Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Models\\Employee.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Models\\Employee.cs",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Models\\Employee.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:23:58.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Employee\\Index.cshtml",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Views\\Employee\\Index.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Employee\\Index.cshtml",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Views\\Employee\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-24T13:36:13.13Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DepartmentRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Repository\\DepartmentRepository.cs",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Repository\\DepartmentRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Repository\\DepartmentRepository.cs",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Repository\\DepartmentRepository.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAC0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T13:01:09.535Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Department.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Models\\Department.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Models\\Department.cs",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:27:59.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddDepartment.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Department\\AddDepartment.cshtml",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Views\\Department\\AddDepartment.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Department\\AddDepartment.cshtml",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Views\\Department\\AddDepartment.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T02:47:37.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ModelViewModel.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\ViewModel\\ModelViewModel.cs",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\ViewModel\\ModelViewModel.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\ViewModel\\ModelViewModel.cs",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\ViewModel\\ModelViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAA1wA4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T03:22:53.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ViewEmployeeModel.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Employee\\ViewEmployeeModel.cshtml",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Views\\Employee\\ViewEmployeeModel.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Employee\\ViewEmployeeModel.cshtml",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Views\\Employee\\ViewEmployeeModel.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvyoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T03:26:40.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Controllers\\EmployeeController.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAG0AAAAAAAAAAAAUwHIAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T13:10:07.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateEmployee.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Employee\\UpdateEmployee.cshtml",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Views\\Employee\\UpdateEmployee.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Employee\\UpdateEmployee.cshtml",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Views\\Employee\\UpdateEmployee.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T03:18:00.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DeleteEmployee.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Employee\\DeleteEmployee.cshtml",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Views\\Employee\\DeleteEmployee.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Employee\\DeleteEmployee.cshtml",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Views\\Employee\\DeleteEmployee.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T03:18:27.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Repository\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Repository\\EmployeeRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Repository\\EmployeeRepository.cs",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Repository\\EmployeeRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:51:22.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DepartmentController.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Controllers\\DepartmentController.cs",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Controllers\\DepartmentController.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Controllers\\DepartmentController.cs",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Controllers\\DepartmentController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAzwE8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T02:34:19.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACUAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-24T13:46:14.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DeleteDepartment.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Department\\DeleteDepartment.cshtml",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Views\\Department\\DeleteDepartment.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Views\\Department\\DeleteDepartment.cshtml",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Views\\Department\\DeleteDepartment.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T02:48:53.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Program.cs",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Program.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Program.cs",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Program.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:37:04.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IDepartmentRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Repository\\IDepartmentRepository.cs",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Repository\\IDepartmentRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Repository\\IDepartmentRepository.cs",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Repository\\IDepartmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:47:53.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Repository\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Repository\\IEmployeeRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Repository\\IEmployeeRepository.cs",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Repository\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:42:45.355Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260524124543_Second.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Migrations\\20260524124543_Second.cs",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Migrations\\20260524124543_Second.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Migrations\\20260524124543_Second.cs",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Migrations\\20260524124543_Second.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBIAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:45:44.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260524123926_Initial.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Migrations\\20260524123926_Initial.cs",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Migrations\\20260524123926_Initial.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Migrations\\20260524123926_Initial.cs",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Migrations\\20260524123926_Initial.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:39:27.181Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\appsettings.json",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\appsettings.json",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\appsettings.json",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-24T12:34:50.37Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "EmployeeContext.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Data\\EmployeeContext.cs",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Data\\EmployeeContext.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Data\\EmployeeContext.cs",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Data\\EmployeeContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-24T12:29:13.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Employee_Department_MVC_CodeFirst",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj",
+              "RelativeDocumentMoniker": "Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj",
+              "ToolTip": "D:\\c#\\assignments\\May\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj",
+              "RelativeToolTip": "Employee_Department_MVC_CodeFirst\\Employee_Department_MVC_CodeFirst.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-24T12:29:19.086Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

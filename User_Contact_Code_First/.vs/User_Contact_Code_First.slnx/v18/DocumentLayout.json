@@ -1,0 +1,45 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|d:\\c#\\assignments\\may\\user_contact_code_first\\user_contact_code_first\\repository\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|solutionrelative:user_contact_code_first\\repository\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ContactRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Repository\\ContactRepository.cs",
+              "RelativeDocumentMoniker": "User_Contact_Code_First\\Repository\\ContactRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Repository\\ContactRepository.cs",
+              "RelativeToolTip": "User_Contact_Code_First\\Repository\\ContactRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T04:20:23.593Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

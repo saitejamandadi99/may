@@ -1,0 +1,14 @@
+D:\c#\assignments\p\Database_Project_1\Linq_Example_Employee_Class\bin\Debug\net8.0\Linq_Example_Employee_Class.exe
+D:\c#\assignments\p\Database_Project_1\Linq_Example_Employee_Class\bin\Debug\net8.0\Linq_Example_Employee_Class.deps.json
+D:\c#\assignments\p\Database_Project_1\Linq_Example_Employee_Class\bin\Debug\net8.0\Linq_Example_Employee_Class.runtimeconfig.json
+D:\c#\assignments\p\Database_Project_1\Linq_Example_Employee_Class\bin\Debug\net8.0\Linq_Example_Employee_Class.dll
+D:\c#\assignments\p\Database_Project_1\Linq_Example_Employee_Class\bin\Debug\net8.0\Linq_Example_Employee_Class.pdb
+D:\c#\assignments\p\Database_Project_1\Linq_Example_Employee_Class\obj\Debug\net8.0\Linq_Example_Employee_Class.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\assignments\p\Database_Project_1\Linq_Example_Employee_Class\obj\Debug\net8.0\Linq_Example_Employee_Class.AssemblyInfoInputs.cache
+D:\c#\assignments\p\Database_Project_1\Linq_Example_Employee_Class\obj\Debug\net8.0\Linq_Example_Employee_Class.AssemblyInfo.cs
+D:\c#\assignments\p\Database_Project_1\Linq_Example_Employee_Class\obj\Debug\net8.0\Linq_Example_Employee_Class.csproj.CoreCompileInputs.cache
+D:\c#\assignments\p\Database_Project_1\Linq_Example_Employee_Class\obj\Debug\net8.0\Linq_Example_Employee_Class.dll
+D:\c#\assignments\p\Database_Project_1\Linq_Example_Employee_Class\obj\Debug\net8.0\refint\Linq_Example_Employee_Class.dll
+D:\c#\assignments\p\Database_Project_1\Linq_Example_Employee_Class\obj\Debug\net8.0\Linq_Example_Employee_Class.pdb
+D:\c#\assignments\p\Database_Project_1\Linq_Example_Employee_Class\obj\Debug\net8.0\Linq_Example_Employee_Class.genruntimeconfig.cache
+D:\c#\assignments\p\Database_Project_1\Linq_Example_Employee_Class\obj\Debug\net8.0\ref\Linq_Example_Employee_Class.dll

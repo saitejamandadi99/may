@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "WebApplication_Razor_Test1/1.0.0": {
+        "runtime": {
+          "WebApplication_Razor_Test1.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WebApplication_Razor_Test1/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

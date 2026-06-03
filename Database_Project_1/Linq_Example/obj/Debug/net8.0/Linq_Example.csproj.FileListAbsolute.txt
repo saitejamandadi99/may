@@ -1,0 +1,14 @@
+D:\c#\assignments\p\Database_Project_1\Linq_Example\bin\Debug\net8.0\Linq_Example.exe
+D:\c#\assignments\p\Database_Project_1\Linq_Example\bin\Debug\net8.0\Linq_Example.deps.json
+D:\c#\assignments\p\Database_Project_1\Linq_Example\bin\Debug\net8.0\Linq_Example.runtimeconfig.json
+D:\c#\assignments\p\Database_Project_1\Linq_Example\bin\Debug\net8.0\Linq_Example.dll
+D:\c#\assignments\p\Database_Project_1\Linq_Example\bin\Debug\net8.0\Linq_Example.pdb
+D:\c#\assignments\p\Database_Project_1\Linq_Example\obj\Debug\net8.0\Linq_Example.GeneratedMSBuildEditorConfig.editorconfig
+D:\c#\assignments\p\Database_Project_1\Linq_Example\obj\Debug\net8.0\Linq_Example.AssemblyInfoInputs.cache
+D:\c#\assignments\p\Database_Project_1\Linq_Example\obj\Debug\net8.0\Linq_Example.AssemblyInfo.cs
+D:\c#\assignments\p\Database_Project_1\Linq_Example\obj\Debug\net8.0\Linq_Example.csproj.CoreCompileInputs.cache
+D:\c#\assignments\p\Database_Project_1\Linq_Example\obj\Debug\net8.0\Linq_Example.dll
+D:\c#\assignments\p\Database_Project_1\Linq_Example\obj\Debug\net8.0\refint\Linq_Example.dll
+D:\c#\assignments\p\Database_Project_1\Linq_Example\obj\Debug\net8.0\Linq_Example.pdb
+D:\c#\assignments\p\Database_Project_1\Linq_Example\obj\Debug\net8.0\Linq_Example.genruntimeconfig.cache
+D:\c#\assignments\p\Database_Project_1\Linq_Example\obj\Debug\net8.0\ref\Linq_Example.dll

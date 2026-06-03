@@ -1,0 +1,46 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model IEnumerable<Movie>
+
+<a asp-action="AddMovie">Add Movie</a>
+
+<a asp-action="MovieViewModelDetail">View ViewModel Movie</a>
+<hr/>
+
+<table class="table table-bordered table-striped">
+    <thead>
+        <tr>
+            <th>Movie Title</th>
+            <th>Movie Rating</th>
+            <th>Movie Status</th>
+            <th>Movie Release Date</th>
+            <th>Genre</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach(var m in Model)
+        {
+            <tr>
+                <td>@m.MovieTitle</td>
+                <td>@m.Rating</td>
+                <td>@m.Status.ToString().Replace("_", " ")</td>
+                <td>@m.ReleaseDate.ToString("dd-MM-yyyy")</td>
+                <td>@m.Genre?.GenreDesc</td>
+                @* <td>@if(m.Genre == null)
+                     {
+                       <td>No Genre</td>
+                     }
+                     else{
+                     <td>@m.Genre.GenreDesc    </td>
+                     }
+                </td> *@
+                <td><a asp-action="UpdateMovie" asp-route-movieId="@m.MovieId" class="btn btn-info">Update Movie</a> | <a asp-action="DeleteMovie" class="btn btn-danger" asp-route-movieId="@m.MovieId">Delete Movie</a></td>
+            </tr>
+        }
+    </tbody>
+</table>

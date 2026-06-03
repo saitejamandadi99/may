@@ -1,0 +1,546 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\repository\\visitorcount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\repository\\visitorcount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\views\\count\\checkvisitors.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\views\\count\\checkvisitors.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\controllers\\countcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\controllers\\countcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\repository\\ivisitorcount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\repository\\ivisitorcount.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\validations\\genrestartattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\validations\\genrestartattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\movie_genre_mvc_code_first.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\data\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\data\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\viewmodel\\modelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\viewmodel\\modelviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\views\\movie\\addmovie.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\views\\movie\\addmovie.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\views\\genre\\addgenre.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\views\\genre\\addgenre.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\views\\genre\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\views\\genre\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\views\\movie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\views\\movie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\repository\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\repository\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\views\\movie\\movieviewmodeldetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\views\\movie\\movieviewmodeldetail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\repository\\genrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\repository\\genrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\views\\movie\\updatemovie.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\views\\movie\\updatemovie.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\views\\movie\\deletemovie.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\views\\movie\\deletemovie.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\views\\genre\\updategenre.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\views\\genre\\updategenre.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\repository\\imovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\repository\\imovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\views\\genre\\deletegenre.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\views\\genre\\deletegenre.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\repository\\igenrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\repository\\igenrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saite\\AppData\\Local\\Temp\\e039a08d-b502-4bbe-ba7e-925ef455b527_MVC_Movie.zip.527\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\migrations\\20260520070849_dataannotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\migrations\\20260520070849_dataannotations.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|d:\\c#\\assignments\\may\\movie_genre_mvc_code_first\\movie_genre_mvc_code_first\\migrations\\20260520061636_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03E97EDF-814E-90E5-C157-E63E00EC97A7}|Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj|solutionrelative:movie_genre_mvc_code_first\\migrations\\20260520061636_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VisitorCount.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Repository\\VisitorCount.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Repository\\VisitorCount.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Repository\\VisitorCount.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Repository\\VisitorCount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:36:37.469Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DatabaseContext.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Data\\DatabaseContext.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Data\\DatabaseContext.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Data\\DatabaseContext.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Data\\DatabaseContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T05:14:19.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Movie_Genre_MVC_code_First.csproj",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-24T12:30:17.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\appsettings.json",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\appsettings.json",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\appsettings.json",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-20T06:04:45.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Program.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Program.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Program.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Program.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:05:39.924Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IVisitorCount.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Repository\\IVisitorCount.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Repository\\IVisitorCount.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Repository\\IVisitorCount.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Repository\\IVisitorCount.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:37:37.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CountController.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Controllers\\CountController.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Controllers\\CountController.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Controllers\\CountController.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Controllers\\CountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T11:40:33.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CheckVisitors.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Count\\CheckVisitors.cshtml",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Views\\Count\\CheckVisitors.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Count\\CheckVisitors.cshtml",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Views\\Count\\CheckVisitors.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-25T11:42:57.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GenreController.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Controllers\\GenreController.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Controllers\\GenreController.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Controllers\\GenreController.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Controllers\\GenreController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T11:44:12.339Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Models\\Movie.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Models\\Movie.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Models\\Movie.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAiwBkAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T05:11:34.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Models\\Genre.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Models\\Genre.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Models\\Genre.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Models\\Genre.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAA+wBEAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T05:09:59.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GenreStartAttribute.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Validations\\GenreStartAttribute.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Validations\\GenreStartAttribute.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Validations\\GenreStartAttribute.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Validations\\GenreStartAttribute.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T03:33:51.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AddMovie.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Movie\\AddMovie.cshtml",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Views\\Movie\\AddMovie.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Movie\\AddMovie.cshtml",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Views\\Movie\\AddMovie.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T06:56:36.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AddGenre.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Genre\\AddGenre.cshtml",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Views\\Genre\\AddGenre.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Genre\\AddGenre.cshtml",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Views\\Genre\\AddGenre.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-20T11:54:39.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Genre\\Index.cshtml",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Views\\Genre\\Index.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Genre\\Index.cshtml",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Views\\Genre\\Index.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACAAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-20T12:00:50.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAUAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-20T12:28:31.295Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ModelViewModel.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\ViewModel\\ModelViewModel.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\ViewModel\\ModelViewModel.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\ViewModel\\ModelViewModel.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\ViewModel\\ModelViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T10:30:41.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Movie\\Index.cshtml",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Views\\Movie\\Index.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Movie\\Index.cshtml",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Views\\Movie\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T06:36:38.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MovieController.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Controllers\\MovieController.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Controllers\\MovieController.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Controllers\\MovieController.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Controllers\\MovieController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwHoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-22T06:36:28.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MovieRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Repository\\MovieRepository.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Repository\\MovieRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Repository\\MovieRepository.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Repository\\MovieRepository.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwCIAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T11:42:09.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T11:47:24.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "MovieViewModelDetail.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Movie\\MovieViewModelDetail.cshtml",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Views\\Movie\\MovieViewModelDetail.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Movie\\MovieViewModelDetail.cshtml",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Views\\Movie\\MovieViewModelDetail.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAkwA8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T10:40:40.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "GenreRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Repository\\GenreRepository.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Repository\\GenreRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Repository\\GenreRepository.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Repository\\GenreRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T11:37:08.767Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "UpdateGenre.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Genre\\UpdateGenre.cshtml",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Views\\Genre\\UpdateGenre.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Genre\\UpdateGenre.cshtml",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Views\\Genre\\UpdateGenre.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T09:55:54.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DeleteGenre.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Genre\\DeleteGenre.cshtml",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Views\\Genre\\DeleteGenre.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Genre\\DeleteGenre.cshtml",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Views\\Genre\\DeleteGenre.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-21T10:17:09.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "UpdateMovie.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Movie\\UpdateMovie.cshtml",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Views\\Movie\\UpdateMovie.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Movie\\UpdateMovie.cshtml",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Views\\Movie\\UpdateMovie.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAIwCUAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T07:55:32.354Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "DeleteMovie.cshtml",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Movie\\DeleteMovie.cshtml",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Views\\Movie\\DeleteMovie.cshtml",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Views\\Movie\\DeleteMovie.cshtml",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Views\\Movie\\DeleteMovie.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-22T07:42:42.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IMovieRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Repository\\IMovieRepository.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Repository\\IMovieRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Repository\\IMovieRepository.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Repository\\IMovieRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T11:41:56.572Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IGenreRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Repository\\IGenreRepository.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Repository\\IGenreRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Repository\\IGenreRepository.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Repository\\IGenreRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T11:35:47.686Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\saite\\AppData\\Local\\Temp\\e039a08d-b502-4bbe-ba7e-925ef455b527_MVC_Movie.zip.527\\Program.cs",
+              "ToolTip": "C:\\Users\\saite\\AppData\\Local\\Temp\\e039a08d-b502-4bbe-ba7e-925ef455b527_MVC_Movie.zip.527\\Program.cs [Read Only]",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T11:31:03.555Z",
+              "EditorCaption": " [Read Only]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "20260520070849_DataAnnotations.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Migrations\\20260520070849_DataAnnotations.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Migrations\\20260520070849_DataAnnotations.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Migrations\\20260520070849_DataAnnotations.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Migrations\\20260520070849_DataAnnotations.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T07:08:49.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "20260520061636_Initial.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Migrations\\20260520061636_Initial.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_MVC_code_First\\Migrations\\20260520061636_Initial.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_MVC_code_First\\Movie_Genre_MVC_code_First\\Migrations\\20260520061636_Initial.cs",
+              "RelativeToolTip": "Movie_Genre_MVC_code_First\\Migrations\\20260520061636_Initial.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-20T06:16:37.226Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,818 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{86896D06-A04C-4304-AB8F-375E423E0ED7}|Movie_Genre_Test\\Movie_Genre_Test.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_test\\controllers\\genrecontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86896D06-A04C-4304-AB8F-375E423E0ED7}|Movie_Genre_Test\\Movie_Genre_Test.csproj|solutionrelative:movie_genre_test\\controllers\\genrecontrollertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\repository\\genrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\repository\\genrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\controllers\\genrecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86896D06-A04C-4304-AB8F-375E423E0ED7}|Movie_Genre_Test\\Movie_Genre_Test.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_test\\controllers\\.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{86896D06-A04C-4304-AB8F-375E423E0ED7}|Movie_Genre_Test\\Movie_Genre_Test.csproj|solutionrelative:movie_genre_test\\controllers\\.editorconfig||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{86896D06-A04C-4304-AB8F-375E423E0ED7}|Movie_Genre_Test\\Movie_Genre_Test.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{86896D06-A04C-4304-AB8F-375E423E0ED7}|Movie_Genre_Test\\Movie_Genre_Test.csproj|solutionrelative:movie_genre_test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\controllers\\configvaluescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\controllers\\configvaluescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\model\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\model\\appsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\controllers\\testexceptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\controllers\\testexceptioncontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\custom\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\custom\\globalexceptionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\repository\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\repository\\authrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\model\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\model\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\dto\\moviereaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\dto\\moviereaddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\dto\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\dto\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\dto\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\profiles\\mappingprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\profiles\\mappingprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\movie_genre_web_api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\movie_genre_web_api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saite\\AppData\\Local\\Temp\\0744747a-18cf-45c7-88f5-600ea2801434_API_Demo.zip.434\\API_Demo\\Controllers\\AuthController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\repository\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\repository\\iauthrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saite\\AppData\\Local\\Temp\\868b3c5e-4226-4c92-afaf-88b7eaf70410_API_Demo.zip.410\\API_Demo\\Repositories\\IAuthRepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saite\\AppData\\Local\\Temp\\42ee47c5-c30f-468c-b66d-4c076ffb5022_API_Demo.zip.022\\API_Demo\\DTO\\LoginResponseDto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\model\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\model\\jwtsettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saite\\AppData\\Local\\Temp\\acac0872-c5f0-4494-83c8-b737029135ca_API_Demo.zip.5ca\\API_Demo\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\services\\iusermovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\services\\iusermovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\services\\usermovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\services\\usermovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\repository\\iusermovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\repository\\iusermovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\repository\\usermovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\repository\\usermovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\model\\usermovie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\model\\usermovie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\controllers\\usermoviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\controllers\\usermoviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\repository\\igenrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\repository\\igenrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\data\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\data\\databasecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Migrations\\20260528053644_UserAndUserRoles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Movie_Genre_Web_Api\\Migrations\\20260528053644_UserAndUserRoles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\services\\genreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\services\\genreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\services\\igenreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\services\\igenreservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saite\\Downloads\\Telegram Desktop\\MovieController (2).cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\repository\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\repository\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\services\\movieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saite\\Downloads\\Telegram Desktop\\GenreService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\services\\imovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\services\\imovieservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saite\\Downloads\\Telegram Desktop\\GenreController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\saite\\Downloads\\Telegram Desktop\\MovieService.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|d:\\c#\\assignments\\may\\movie_genre_web_api\\movie_genre_web_api\\migrations\\20260528054111_useranduserroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6DE6DC6A-3868-2C17-4ADC-49BA11E98680}|Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj|solutionrelative:movie_genre_web_api\\migrations\\20260528054111_useranduserroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GenreControllerTests.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Test\\Controllers\\GenreControllerTests.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Test\\Controllers\\GenreControllerTests.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Test\\Controllers\\GenreControllerTests.cs",
+              "RelativeToolTip": "Movie_Genre_Test\\Controllers\\GenreControllerTests.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAowHYAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T05:32:40.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": ".editorconfig",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Test\\Controllers\\.editorconfig",
+              "RelativeDocumentMoniker": "Movie_Genre_Test\\Controllers\\.editorconfig",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Test\\Controllers\\.editorconfig",
+              "RelativeToolTip": "Movie_Genre_Test\\Controllers\\.editorconfig",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-06-02T05:32:30.255Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Test\\UnitTest1.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Test\\UnitTest1.cs",
+              "RelativeToolTip": "Movie_Genre_Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-02T05:28:43.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:21:35.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GenreRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Repository\\GenreRepository.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Repository\\GenreRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Repository\\GenreRepository.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Repository\\GenreRepository.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBsAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T06:20:35.795Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GenreController.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Controllers\\GenreController.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Controllers\\GenreController.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Controllers\\GenreController.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Controllers\\GenreController.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAxwCgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T05:52:15.797Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Repository\\AuthRepository.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Repository\\AuthRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Repository\\AuthRepository.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Repository\\AuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T09:59:10.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConfigValuesController.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Controllers\\ConfigValuesController.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Controllers\\ConfigValuesController.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Controllers\\ConfigValuesController.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Controllers\\ConfigValuesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T06:26:01.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Program.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Program.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Program.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Program.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAQwC4AAABlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-25T08:04:59.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\appsettings.json",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\appsettings.json",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-28T05:37:47.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\appsettings.Development.json",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\appsettings.Development.json",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-06-01T06:23:41.52Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TestExceptionController.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Controllers\\TestExceptionController.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Controllers\\TestExceptionController.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Controllers\\TestExceptionController.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Controllers\\TestExceptionController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T05:00:58.539Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppSettings.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Model\\AppSettings.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Model\\AppSettings.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Model\\AppSettings.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Model\\AppSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T06:21:50.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "GlobalExceptionHandler.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Custom\\GlobalExceptionHandler.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Custom\\GlobalExceptionHandler.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Custom\\GlobalExceptionHandler.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Custom\\GlobalExceptionHandler.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwBsAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T05:03:42.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MovieController.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Controllers\\MovieController.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Controllers\\MovieController.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Controllers\\MovieController.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Controllers\\MovieController.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAswGIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T05:54:47.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MovieReadDTO.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\DTO\\MovieReadDTO.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\DTO\\MovieReadDTO.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\DTO\\MovieReadDTO.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\DTO\\MovieReadDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T07:07:59.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginResponseDTO.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\DTO\\LoginResponseDTO.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\DTO\\LoginResponseDTO.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\DTO\\LoginResponseDTO.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\DTO\\LoginResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T09:57:24.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Model\\UserRole.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Model\\UserRole.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Model\\UserRole.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Model\\UserRole.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:25:40.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "LoginRequestDTO.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\DTO\\LoginRequestDTO.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\DTO\\LoginRequestDTO.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\DTO\\LoginRequestDTO.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\DTO\\LoginRequestDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T09:56:50.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MappingProfiles.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Profiles\\MappingProfiles.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Profiles\\MappingProfiles.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Profiles\\MappingProfiles.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Profiles\\MappingProfiles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T07:13:06.874Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Movie_Genre_Web_Api.csproj",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Movie_Genre_Web_Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-27T07:19:53.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IAuthRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Repository\\IAuthRepository.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Repository\\IAuthRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Repository\\IAuthRepository.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Repository\\IAuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T09:59:02.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IAuthRepository.cs",
+              "DocumentMoniker": "C:\\Users\\saite\\AppData\\Local\\Temp\\868b3c5e-4226-4c92-afaf-88b7eaf70410_API_Demo.zip.410\\API_Demo\\Repositories\\IAuthRepository.cs",
+              "ToolTip": "C:\\Users\\saite\\AppData\\Local\\Temp\\868b3c5e-4226-4c92-afaf-88b7eaf70410_API_Demo.zip.410\\API_Demo\\Repositories\\IAuthRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T09:59:34.842Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Services\\IAuthService.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Services\\IAuthService.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:07:05.543Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Services\\AuthService.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Services\\AuthService.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Services\\AuthService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAYwCwAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:07:30.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\saite\\AppData\\Local\\Temp\\0744747a-18cf-45c7-88f5-600ea2801434_API_Demo.zip.434\\API_Demo\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\saite\\AppData\\Local\\Temp\\0744747a-18cf-45c7-88f5-600ea2801434_API_Demo.zip.434\\API_Demo\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T10:21:11.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\saite\\AppData\\Local\\Temp\\42ee47c5-c30f-468c-b66d-4c076ffb5022_API_Demo.zip.022\\API_Demo\\DTO\\LoginResponseDto.cs",
+              "ToolTip": "C:\\Users\\saite\\AppData\\Local\\Temp\\42ee47c5-c30f-468c-b66d-4c076ffb5022_API_Demo.zip.022\\API_Demo\\DTO\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T09:57:53.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "JWTSettings.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Model\\JWTSettings.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Model\\JWTSettings.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Model\\JWTSettings.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Model\\JWTSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T09:56:24.707Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\saite\\AppData\\Local\\Temp\\acac0872-c5f0-4494-83c8-b737029135ca_API_Demo.zip.5ca\\API_Demo\\Program.cs",
+              "ToolTip": "C:\\Users\\saite\\AppData\\Local\\Temp\\acac0872-c5f0-4494-83c8-b737029135ca_API_Demo.zip.5ca\\API_Demo\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAIBZwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T09:44:06.652Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UserMovieService.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Services\\UserMovieService.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Services\\UserMovieService.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Services\\UserMovieService.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Services\\UserMovieService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T06:19:16.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "IUserMovieRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Repository\\IUserMovieRepository.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Repository\\IUserMovieRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Repository\\IUserMovieRepository.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Repository\\IUserMovieRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T06:11:25.706Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IUserMovieService.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Services\\IUserMovieService.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Services\\IUserMovieService.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Services\\IUserMovieService.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Services\\IUserMovieService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T06:17:53.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UserMovieRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Repository\\UserMovieRepository.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Repository\\UserMovieRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Repository\\UserMovieRepository.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Repository\\UserMovieRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAgwC0AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T06:11:35.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "UserMovie.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Model\\UserMovie.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Model\\UserMovie.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Model\\UserMovie.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Model\\UserMovie.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwBUAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:25:47.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UserMovieController.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Controllers\\UserMovieController.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Controllers\\UserMovieController.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Controllers\\UserMovieController.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Controllers\\UserMovieController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAkwEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T06:24:25.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "IGenreRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Repository\\IGenreRepository.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Repository\\IGenreRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Repository\\IGenreRepository.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Repository\\IGenreRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T06:22:45.243Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20260528054111_UserAndUserRoles.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Migrations\\20260528054111_UserAndUserRoles.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Migrations\\20260528054111_UserAndUserRoles.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Migrations\\20260528054111_UserAndUserRoles.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Migrations\\20260528054111_UserAndUserRoles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:41:11.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "20260528053644_UserAndUserRoles.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Migrations\\20260528053644_UserAndUserRoles.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Migrations\\20260528053644_UserAndUserRoles.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Migrations\\20260528053644_UserAndUserRoles.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Migrations\\20260528053644_UserAndUserRoles.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:36:44.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "DatabaseContext.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Data\\DatabaseContext.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Data\\DatabaseContext.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Data\\DatabaseContext.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Data\\DatabaseContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:35:09.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "MovieController (2).cs",
+              "DocumentMoniker": "C:\\Users\\saite\\Downloads\\Telegram Desktop\\MovieController (2).cs",
+              "ToolTip": "C:\\Users\\saite\\Downloads\\Telegram Desktop\\MovieController (2).cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T05:54:40.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "IGenreService.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Services\\IGenreService.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Services\\IGenreService.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Services\\IGenreService.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Services\\IGenreService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T05:44:52.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "GenreService.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Services\\GenreService.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Services\\GenreService.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Services\\GenreService.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Services\\GenreService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwCMAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T05:44:50.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "MovieRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Repository\\MovieRepository.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Repository\\MovieRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Repository\\MovieRepository.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Repository\\MovieRepository.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAswEYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T06:14:49.253Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "GenreController.cs",
+              "DocumentMoniker": "C:\\Users\\saite\\Downloads\\Telegram Desktop\\GenreController.cs",
+              "ToolTip": "C:\\Users\\saite\\Downloads\\Telegram Desktop\\GenreController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAACBjwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T05:52:11.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MovieService.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Services\\MovieService.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Services\\MovieService.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Services\\MovieService.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Services\\MovieService.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T05:44:55.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "GenreService.cs",
+              "DocumentMoniker": "C:\\Users\\saite\\Downloads\\Telegram Desktop\\GenreService.cs",
+              "ToolTip": "C:\\Users\\saite\\Downloads\\Telegram Desktop\\GenreService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAACBjwB4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T06:21:29.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IMovieService.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Services\\IMovieService.cs",
+              "RelativeDocumentMoniker": "Movie_Genre_Web_Api\\Services\\IMovieService.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\Movie_Genre_Web_Api\\Movie_Genre_Web_Api\\Services\\IMovieService.cs",
+              "RelativeToolTip": "Movie_Genre_Web_Api\\Services\\IMovieService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwA0AAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T05:44:53.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "MovieService.cs",
+              "DocumentMoniker": "C:\\Users\\saite\\Downloads\\Telegram Desktop\\MovieService.cs",
+              "ToolTip": "C:\\Users\\saite\\Downloads\\Telegram Desktop\\MovieService.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAACBjwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T05:45:00.742Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

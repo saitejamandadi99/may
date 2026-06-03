@@ -1,0 +1,48 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model Movie
+<form asp-action="AddMovie" method="post">
+
+    <div  class="form-control">
+        <label>Movie Title: </label>
+        <input asp-for="MovieTitle" class="form-control"/>
+        <span asp-validation-for="MovieTitle" class="text-danger"></span>
+    </div>
+
+    <div  class="form-control">
+        <label>Movie Status: </label>
+        <select asp-for="Status" class="form-control" asp-items="Html.GetEnumSelectList<Status>()">
+
+            <option value="">----Select Status----</option>
+        </select>
+        <span asp-validation-for="Status" class="text-danger"></span>
+    </div>
+
+    <div  class="form-control">
+        <label>Movie Rating: </label>
+        <input asp-for="Rating" class="form-control"/>
+        <span asp-validation-for="Rating" class="text-danger"></span>
+    </div>
+
+    <div class="form-control">
+        <label>Movie Release Date: </label>
+        <input asp-for="ReleaseDate" class="form-control" />
+        <span asp-validation-for="ReleaseDate" class="text-danger"></span>
+    </div>
+
+    <div class="form-control">
+        <label>Movie Genre: </label>
+        <select asp-for="GenreId" class="form-control" asp-items="@ViewBag.Genres">
+            <option value="">--Select Genres----</option>    
+        </select>
+        <span asp-validation-for="GenreId" class="text-danger"></span>
+    </div>
+
+    <div class="form-control">
+        <button type="submit" class="btn btn-primary"> Add Movie </button>
+    </div>
+</form>
+

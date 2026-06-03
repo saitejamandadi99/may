@@ -1,0 +1,43 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model IEnumerable<Employee_Department_MVC_CodeFirst.ViewModel.ModelViewModel>
+
+<h2>Employee View Model Details</h2>
+
+<table class="table table-bordered table-striped">
+
+    <thead>
+        <tr>
+            <th>Employee Name</th>
+            <th>Email</th>
+            <th>Phone Number</th>
+            <th>Salary</th>
+            <th>Salary Category</th>
+            <th>Department Name</th>
+            <th>Department Code</th>
+        </tr>
+    </thead>
+
+    <tbody>
+
+        @foreach (var e in Model)
+        {
+            <tr style="color:@e.Color">
+
+                <td>@e.EmployeeName</td>
+                <td>@e.Email</td>
+                <td>@e.PhoneNumber</td>
+                <td>@e.Salary</td>
+                <td>@e.SalaryCategory</td>
+                <td>@e.DepartmentName</td>
+                <td>@e.DepartmentCode</td>
+
+            </tr>
+        }
+
+    </tbody>
+
+</table>

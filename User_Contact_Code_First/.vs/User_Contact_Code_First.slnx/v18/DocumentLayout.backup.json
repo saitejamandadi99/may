@@ -1,0 +1,220 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|d:\\c#\\assignments\\may\\user_contact_code_first\\user_contact_code_first\\repository\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|solutionrelative:user_contact_code_first\\repository\\contactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|d:\\c#\\assignments\\may\\user_contact_code_first\\user_contact_code_first\\repository\\contactdetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|solutionrelative:user_contact_code_first\\repository\\contactdetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|d:\\c#\\assignments\\may\\user_contact_code_first\\user_contact_code_first\\repository\\icontactdetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|solutionrelative:user_contact_code_first\\repository\\icontactdetailsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|d:\\c#\\assignments\\may\\user_contact_code_first\\user_contact_code_first\\models\\contact_details.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|solutionrelative:user_contact_code_first\\models\\contact_details.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|d:\\c#\\assignments\\may\\user_contact_code_first\\user_contact_code_first\\data\\usercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|solutionrelative:user_contact_code_first\\data\\usercontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|d:\\c#\\assignments\\may\\user_contact_code_first\\user_contact_code_first\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|solutionrelative:user_contact_code_first\\models\\contact.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|d:\\c#\\assignments\\may\\user_contact_code_first\\user_contact_code_first\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|solutionrelative:user_contact_code_first\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|d:\\c#\\assignments\\may\\user_contact_code_first\\user_contact_code_first\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|solutionrelative:user_contact_code_first\\repository\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|d:\\c#\\assignments\\may\\user_contact_code_first\\user_contact_code_first\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|solutionrelative:user_contact_code_first\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|d:\\c#\\assignments\\may\\user_contact_code_first\\user_contact_code_first\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|solutionrelative:user_contact_code_first\\repository\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|d:\\c#\\assignments\\may\\user_contact_code_first\\user_contact_code_first\\repository\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|solutionrelative:user_contact_code_first\\repository\\icontactrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|d:\\c#\\assignments\\may\\user_contact_code_first\\user_contact_code_first\\migrations\\20260512082244_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{990AAAE7-9F24-1E05-0A47-C2141584FA5D}|User_Contact_Code_First\\User_Contact_Code_First.csproj|solutionrelative:user_contact_code_first\\migrations\\20260512082244_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Contact_Details.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Models\\Contact_Details.cs",
+              "RelativeDocumentMoniker": "User_Contact_Code_First\\Models\\Contact_Details.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Models\\Contact_Details.cs",
+              "RelativeToolTip": "User_Contact_Code_First\\Models\\Contact_Details.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:02:14.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Models\\User.cs",
+              "RelativeDocumentMoniker": "User_Contact_Code_First\\Models\\User.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Models\\User.cs",
+              "RelativeToolTip": "User_Contact_Code_First\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T07:58:33.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserContext.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Data\\UserContext.cs",
+              "RelativeDocumentMoniker": "User_Contact_Code_First\\Data\\UserContext.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Data\\UserContext.cs",
+              "RelativeToolTip": "User_Contact_Code_First\\Data\\UserContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABQAAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:11:29.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IContactDetailsRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Repository\\IContactDetailsRepository.cs",
+              "RelativeDocumentMoniker": "User_Contact_Code_First\\Repository\\IContactDetailsRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Repository\\IContactDetailsRepository.cs",
+              "RelativeToolTip": "User_Contact_Code_First\\Repository\\IContactDetailsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:39:32.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ContactDetailsRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Repository\\ContactDetailsRepository.cs",
+              "RelativeDocumentMoniker": "User_Contact_Code_First\\Repository\\ContactDetailsRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Repository\\ContactDetailsRepository.cs",
+              "RelativeToolTip": "User_Contact_Code_First\\Repository\\ContactDetailsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T12:40:36.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ContactRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Repository\\ContactRepository.cs",
+              "RelativeDocumentMoniker": "User_Contact_Code_First\\Repository\\ContactRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Repository\\ContactRepository.cs",
+              "RelativeToolTip": "User_Contact_Code_First\\Repository\\ContactRepository.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAQwFgAAACqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T11:50:40.262Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Contact.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Models\\Contact.cs",
+              "RelativeDocumentMoniker": "User_Contact_Code_First\\Models\\Contact.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Models\\Contact.cs",
+              "RelativeToolTip": "User_Contact_Code_First\\Models\\Contact.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:00:03.897Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Repository\\UserRepository.cs",
+              "RelativeDocumentMoniker": "User_Contact_Code_First\\Repository\\UserRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Repository\\UserRepository.cs",
+              "RelativeToolTip": "User_Contact_Code_First\\Repository\\UserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG8AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T11:13:11.615Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IuserRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Repository\\IuserRepository.cs",
+              "RelativeDocumentMoniker": "User_Contact_Code_First\\Repository\\IuserRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Repository\\IuserRepository.cs",
+              "RelativeToolTip": "User_Contact_Code_First\\Repository\\IuserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T11:14:08.485Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IContactRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Repository\\IContactRepository.cs",
+              "RelativeDocumentMoniker": "User_Contact_Code_First\\Repository\\IContactRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Repository\\IContactRepository.cs",
+              "RelativeToolTip": "User_Contact_Code_First\\Repository\\IContactRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T11:49:41.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20260512082244_InitialCreate.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Migrations\\20260512082244_InitialCreate.cs",
+              "RelativeDocumentMoniker": "User_Contact_Code_First\\Migrations\\20260512082244_InitialCreate.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Migrations\\20260512082244_InitialCreate.cs",
+              "RelativeToolTip": "User_Contact_Code_First\\Migrations\\20260512082244_InitialCreate.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAQwFIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T08:22:44.576Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Program.cs",
+              "RelativeDocumentMoniker": "User_Contact_Code_First\\Program.cs",
+              "ToolTip": "D:\\c#\\assignments\\May\\User_Contact_Code_First\\User_Contact_Code_First\\Program.cs",
+              "RelativeToolTip": "User_Contact_Code_First\\Program.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwBIAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T07:58:07.991Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

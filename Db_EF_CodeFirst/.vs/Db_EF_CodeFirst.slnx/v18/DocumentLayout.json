@@ -1,0 +1,194 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|d:\\c#\\assignments\\p\\db_ef_codefirst\\db_ef_codefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|solutionrelative:db_ef_codefirst\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|d:\\c#\\assignments\\p\\db_ef_codefirst\\db_ef_codefirst\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|solutionrelative:db_ef_codefirst\\models\\movie.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|d:\\c#\\assignments\\p\\db_ef_codefirst\\db_ef_codefirst\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|solutionrelative:db_ef_codefirst\\models\\genre.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|d:\\c#\\assignments\\p\\db_ef_codefirst\\db_ef_codefirst\\data\\moviecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|solutionrelative:db_ef_codefirst\\data\\moviecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|d:\\c#\\assignments\\p\\db_ef_codefirst\\db_ef_codefirst\\repository\\imovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|solutionrelative:db_ef_codefirst\\repository\\imovierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|d:\\c#\\assignments\\p\\db_ef_codefirst\\db_ef_codefirst\\repository\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|solutionrelative:db_ef_codefirst\\repository\\movierepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|d:\\c#\\assignments\\p\\db_ef_codefirst\\db_ef_codefirst\\repository\\genrerespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|solutionrelative:db_ef_codefirst\\repository\\genrerespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|d:\\c#\\assignments\\p\\db_ef_codefirst\\db_ef_codefirst\\repository\\igenrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|solutionrelative:db_ef_codefirst\\repository\\igenrerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|d:\\c#\\assignments\\p\\db_ef_codefirst\\db_ef_codefirst\\migrations\\20260511055302_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|solutionrelative:db_ef_codefirst\\migrations\\20260511055302_initial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|d:\\c#\\assignments\\p\\db_ef_codefirst\\db_ef_codefirst\\db_ef_codefirst.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{95DE1B50-E183-41C8-A3F3-1D127E777E49}|Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj|solutionrelative:db_ef_codefirst\\db_ef_codefirst.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MovieRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Repository\\MovieRepository.cs",
+              "RelativeDocumentMoniker": "Db_EF_CodeFirst\\Repository\\MovieRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Repository\\MovieRepository.cs",
+              "RelativeToolTip": "Db_EF_CodeFirst\\Repository\\MovieRepository.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAswFgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T10:16:05.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IMovieRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Repository\\IMovieRepository.cs",
+              "RelativeDocumentMoniker": "Db_EF_CodeFirst\\Repository\\IMovieRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Repository\\IMovieRepository.cs",
+              "RelativeToolTip": "Db_EF_CodeFirst\\Repository\\IMovieRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAUwAYAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T10:14:53.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GenreRespository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Repository\\GenreRespository.cs",
+              "RelativeDocumentMoniker": "Db_EF_CodeFirst\\Repository\\GenreRespository.cs",
+              "ToolTip": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Repository\\GenreRespository.cs",
+              "RelativeToolTip": "Db_EF_CodeFirst\\Repository\\GenreRespository.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAswFkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T10:05:23.462Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IGenreRepository.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Repository\\IGenreRepository.cs",
+              "RelativeDocumentMoniker": "Db_EF_CodeFirst\\Repository\\IGenreRepository.cs",
+              "ToolTip": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Repository\\IGenreRepository.cs",
+              "RelativeToolTip": "Db_EF_CodeFirst\\Repository\\IGenreRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T10:04:27.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "20260511055302_Initial.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Migrations\\20260511055302_Initial.cs",
+              "RelativeDocumentMoniker": "Db_EF_CodeFirst\\Migrations\\20260511055302_Initial.cs",
+              "ToolTip": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Migrations\\20260511055302_Initial.cs",
+              "RelativeToolTip": "Db_EF_CodeFirst\\Migrations\\20260511055302_Initial.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCoAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T05:53:02.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MovieContext.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Data\\MovieContext.cs",
+              "RelativeDocumentMoniker": "Db_EF_CodeFirst\\Data\\MovieContext.cs",
+              "ToolTip": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Data\\MovieContext.cs",
+              "RelativeToolTip": "Db_EF_CodeFirst\\Data\\MovieContext.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T05:46:55.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Genre.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Models\\Genre.cs",
+              "RelativeDocumentMoniker": "Db_EF_CodeFirst\\Models\\Genre.cs",
+              "ToolTip": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Models\\Genre.cs",
+              "RelativeToolTip": "Db_EF_CodeFirst\\Models\\Genre.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T05:44:35.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Db_EF_CodeFirst",
+              "DocumentMoniker": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj",
+              "RelativeDocumentMoniker": "Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj",
+              "ToolTip": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj",
+              "RelativeToolTip": "Db_EF_CodeFirst\\Db_EF_CodeFirst.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-11T05:41:15.849Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Movie.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Models\\Movie.cs",
+              "RelativeDocumentMoniker": "Db_EF_CodeFirst\\Models\\Movie.cs",
+              "ToolTip": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Models\\Movie.cs",
+              "RelativeToolTip": "Db_EF_CodeFirst\\Models\\Movie.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T05:40:24.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Program.cs",
+              "RelativeDocumentMoniker": "Db_EF_CodeFirst\\Program.cs",
+              "ToolTip": "D:\\c#\\assignments\\p\\Db_EF_CodeFirst\\Db_EF_CodeFirst\\Program.cs",
+              "RelativeToolTip": "Db_EF_CodeFirst\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwBEAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-11T05:35:37.017Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+﻿@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+@model Employee
+
+<form asp-action="UpdateEmployee" method="post">
+
+    <input type="hidden" asp-for="EmpId" />
+
+    <div class="form-control">
+        <label>Employee Name</label>
+        <input asp-for="EmpName" class="form-control" />
+    </div>
+
+    <div class="form-control">
+        <label>Email</label>
+        <input asp-for="Email" class="form-control" />
+    </div>
+
+    <div class="form-control">
+        <label>Phone Number</label>
+        <input asp-for="PhoneNumber" class="form-control" />
+    </div>
+
+    <div class="form-control">
+        <label>Department</label>
+        <select asp-for="DeptId"
+                class="form-control"
+                asp-items="@ViewBag.Departments">
+        </select>
+    </div>
+
+    <div class="form-control">
+        <label>Salary</label>
+        <input asp-for="Salary" class="form-control" />
+    </div>
+
+    <div class="form-control">
+        <button type="submit"
+                class="btn btn-primary">
+            Update Employee
+        </button>
+    </div>
+
+</form>
